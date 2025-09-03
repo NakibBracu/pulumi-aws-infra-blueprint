@@ -1,0 +1,5 @@
+config:
+  aws:region: ap-southeast-1
+  pulumi-aws-infra-blueprint-dev:myPublicIp: "103.191.50.64"
+  pulumi-aws-infra-blueprint-dev:privateKeyPath: "./MyKeyPair.pem"
+  pulumi-aws-infra-blueprint-dev:sshKeyName: "MyKeyPair"
